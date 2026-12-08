@@ -40,13 +40,24 @@ if __name__ == "__main__":
         sys.exit()
     import multiprocessing as mp
     n = int(DUR * FPS)
-    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-                           "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-tune", "animation",
-                           "-pix_fmt", "yuv420p", f"{args.build}/video.mp4"], stdin=subprocess.PIPE)
+    SEG = 2400
+    segdir = f"{args.build}/segs"; os.makedirs(segdir, exist_ok=True)
     t0 = time.time()
     with mp.get_context("fork").Pool(args.workers) as pool:
-        for k, fr in enumerate(pool.imap(frame, range(n), chunksize=8)):
-            ff.stdin.write(fr.tobytes())
-            if k % 900 == 0:
-                print(f"{k}/{n} {time.time() - t0:.0f}s", flush=True)
-    ff.stdin.close(); ff.wait(); print("done", time.time() - t0)
+        for si, s0 in enumerate(range(0, n, SEG)):
+            out = f"{segdir}/seg_{si:03d}.mp4"
+            if os.path.exists(out):
+                continue
+            ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+                                   "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-tune", "animation",
+                                   "-pix_fmt", "yuv420p", out + ".tmp.mp4"], stdin=subprocess.PIPE)
+            for fr in pool.imap(frame, range(s0, min(s0 + SEG, n)), chunksize=8):
+                ff.stdin.write(fr.tobytes())
+            ff.stdin.close(); ff.wait()
+            os.rename(out + ".tmp.mp4", out)
+            print(f"segment {si} done ({min(s0 + SEG, n)}/{n}) {time.time() - t0:.0f}s", flush=True)
+    segs = sorted(f for f in os.listdir(segdir) if f.startswith("seg_") and f.endswith(".mp4") and "tmp" not in f)
+    open(f"{segdir}/list.txt", "w").write("".join(f"file '{f}'\n" for f in segs))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{segdir}/list.txt", "-c", "copy",
+                    f"{args.build}/video.mp4"], check=True)
+    print("done", time.time() - t0)
