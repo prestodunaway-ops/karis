@@ -610,6 +610,16 @@ _gr = np.random.default_rng(21)
 GRID = [(330 + (i % 24) * 30, 270 + (i // 24) * 38, -math.log2(_gr.random())) for i in range(24 * 12)]
 
 
+def tree(img, x, y, ang, L, depth, c, a):
+    """Recursive fractal tree (module-level: a nested recursive closure would keep each frame alive)."""
+    if depth == 0:
+        return
+    x2, y2 = x + L * math.cos(ang), y - L * math.sin(ang)
+    line(img, (x, y), (x2, y2), c, a, max(1, depth))
+    tree(img, x2, y2, ang + 0.42, L * 0.72, depth - 1, c, a)
+    tree(img, x2, y2, ang - 0.38, L * 0.7, depth - 1, c, a)
+
+
 def halflife(img, t, b, e, d):
     a = ph(t, b, 0, 2)
     nucleus(img, CX, 500, 10, 12, 24, a, t, seed=44, jit=1.5)
@@ -667,14 +677,7 @@ def halflife(img, t, b, e, d):
     alive_t = 1 - P(t, b[8] + (e[8] - b[8]) * 0.45, 1.0)
     tc = "grn" if alive_t > 0.5 else "gry"
 
-    def branch(x, y, ang, L, depth, k):
-        if depth == 0:
-            return
-        x2, y2 = x + L * math.cos(ang), y - L * math.sin(ang)
-        line(img, (x, y), (x2, y2), tc, a4 * (0.5 + 0.5 * alive_t), max(1, depth))
-        branch(x2, y2, ang + 0.42, L * 0.72, depth - 1, k)
-        branch(x2, y2, ang - 0.38, L * 0.7, depth - 1, k)
-    branch(520, 920, math.pi / 2, 170, 7, 0)
+    tree(img, 520, 920, math.pi / 2, 170, 7, tc, a4 * (0.5 + 0.5 * alive_t))
     if alive_t > 0:
         for k in range(10):
             u = ((t * 0.5 + k / 10) % 1)
