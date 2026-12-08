@@ -152,6 +152,8 @@ def _font(name, size):
 def _mask(s, size, font, rot):
     k = (s, size, font, rot)
     if k not in _tc:
+        if len(_tc) > 1500:  # live counters create new strings every frame: keep the cache bounded
+            _tc.clear()
         f = _font(font, size)
         x0, y0, x1, y1 = f.getbbox(s)
         pad = 6

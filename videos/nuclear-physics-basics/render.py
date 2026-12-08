@@ -7,7 +7,7 @@ from neon import W, H, A, F, text, line
 from scenes import SCENES
 
 FPS = 30
-ap = argparse.ArgumentParser(); ap.add_argument("build"); ap.add_argument("--stills"); ap.add_argument("--workers", type=int, default=4)
+ap = argparse.ArgumentParser(); ap.add_argument("build"); ap.add_argument("--stills"); ap.add_argument("--workers", type=int, default=4); ap.add_argument("--one", action="store_true")
 args = ap.parse_args()
 TL = json.load(open(f"{args.build}/timeline.json"))
 DUR, SECS = TL["duration"], TL["sections"]
@@ -56,6 +56,8 @@ if __name__ == "__main__":
             ff.stdin.close(); ff.wait()
             os.rename(out + ".tmp.mp4", out)
             print(f"segment {si} done ({min(s0 + SEG, n)}/{n}) {time.time() - t0:.0f}s", flush=True)
+            if args.one:
+                sys.exit(0)
     segs = sorted(f for f in os.listdir(segdir) if f.startswith("seg_") and f.endswith(".mp4") and "tmp" not in f)
     open(f"{segdir}/list.txt", "w").write("".join(f"file '{f}'\n" for f in segs))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{segdir}/list.txt", "-c", "copy",
