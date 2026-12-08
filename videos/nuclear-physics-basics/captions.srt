@@ -1,0 +1,607 @@
+1
+00:00:01,199 --> 00:00:03,851
+Everything you have ever touched is made of atoms.
+
+2
+00:00:04,301 --> 00:00:10,552
+And at the heart of every atom sits something so small, so dense, and so powerful, that it lights up the stars.
+
+3
+00:00:11,002 --> 00:00:11,831
+The nucleus.
+
+4
+00:00:12,281 --> 00:00:14,992
+In the next fifteen minutes, we're going to go inside it.
+
+5
+00:00:15,442 --> 00:00:24,001
+What it's made of, what holds it together, why some nuclei fall apart, and how splitting or fusing them releases more energy than anything else we know.
+
+6
+00:00:24,451 --> 00:00:27,605
+No equations you need to memorize. Just the ideas.
+
+7
+00:00:28,055 --> 00:00:28,880
+Let's begin.
+
+8
+00:00:30,630 --> 00:00:36,749
+In 1911, a team led by the physicist Ernest Rutherford ran a strange experiment.
+
+9
+00:00:37,199 --> 00:00:44,657
+They fired tiny, fast-moving particles, called alpha particles, at a sheet of gold foil just a few thousand atoms thick.
+
+10
+00:00:45,107 --> 00:00:48,631
+Most of them passed straight through, as if the foil were barely there.
+
+11
+00:00:49,081 --> 00:00:50,942
+But a few bounced almost straight back.
+
+12
+00:00:51,392 --> 00:00:58,578
+Rutherford said it was as if you fired a fifteen-inch artillery shell at a piece of tissue paper, and it came back and hit you.
+
+13
+00:00:59,028 --> 00:01:06,280
+The only explanation was that almost all of an atom's mass is packed into a tiny, dense, positively charged core.
+
+14
+00:01:06,730 --> 00:01:08,201
+He had discovered the nucleus.
+
+15
+00:01:09,951 --> 00:01:11,236
+Just how tiny is it?
+
+16
+00:01:11,686 --> 00:01:15,008
+An atom is about a tenth of a billionth of a meter across.
+
+17
+00:01:15,458 --> 00:01:18,940
+The nucleus is roughly a hundred thousand times smaller than that.
+
+18
+00:01:19,390 --> 00:01:25,894
+If an atom were blown up to the size of a football stadium, the nucleus would be a small marble sitting on the center spot.
+
+19
+00:01:26,344 --> 00:01:33,895
+Everything else, the whole rest of the stadium, is the domain of the electrons: light, fast, and spread out in a fuzzy cloud.
+
+20
+00:01:34,345 --> 00:01:38,787
+Yet that marble holds more than ninety nine point nine percent of the atom's mass.
+
+21
+00:01:39,237 --> 00:01:48,247
+Which means that you, and everything around you, are mostly empty space, with almost all of your weight concentrated in specks far too small to ever see.
+
+22
+00:01:49,997 --> 00:01:51,582
+So what's inside the nucleus?
+
+23
+00:01:52,032 --> 00:01:57,283
+Two kinds of particles, called protons and neutrons. Together, we call them nucleons.
+
+24
+00:01:57,733 --> 00:02:00,488
+Protons carry a positive electric charge.
+
+25
+00:02:00,938 --> 00:02:05,098
+Neutrons, as the name suggests, are neutral. They have no charge at all.
+
+26
+00:02:05,548 --> 00:02:11,097
+They're nearly identical in mass, and each is about eighteen hundred times heavier than an electron.
+
+27
+00:02:11,547 --> 00:02:20,244
+The number of protons is the single most important number in chemistry. It's called the atomic number, and it decides which element an atom is.
+
+28
+00:02:20,694 --> 00:02:29,602
+One proton is hydrogen. Two is helium. Six is carbon. Eight is oxygen. Twenty six is iron. Seventy nine is gold.
+
+29
+00:02:30,052 --> 00:02:34,236
+Add or remove a proton, and you have changed one element into another.
+
+30
+00:02:34,686 --> 00:02:38,418
+Add up the protons and neutrons together, and you get the mass number.
+
+31
+00:02:38,868 --> 00:02:44,439
+Carbon twelve, for example, has six protons and six neutrons, for a mass number of twelve.
+
+32
+00:02:46,189 --> 00:02:49,107
+But here's a twist. The number of neutrons can vary.
+
+33
+00:02:49,557 --> 00:02:54,192
+Atoms of the same element with different numbers of neutrons are called isotopes.
+
+34
+00:02:54,642 --> 00:02:58,385
+Take hydrogen. Most hydrogen is just a single proton.
+
+35
+00:02:58,835 --> 00:03:03,124
+Add one neutron and you get deuterium, sometimes called heavy hydrogen.
+
+36
+00:03:03,574 --> 00:03:05,256
+Add two, and you get tritium.
+
+37
+00:03:05,706 --> 00:03:13,723
+Chemically, they behave almost the same, because chemistry is driven by the electrons, and the electrons only care about the protons.
+
+38
+00:03:14,173 --> 00:03:17,503
+But in the nucleus, those extra neutrons change everything.
+
+39
+00:03:17,953 --> 00:03:23,681
+Deuterium is perfectly stable. Tritium is radioactive, and over time it falls apart.
+
+40
+00:03:24,131 --> 00:03:29,817
+Same with carbon. Carbon twelve and carbon thirteen are stable. Carbon fourteen is not.
+
+41
+00:03:30,267 --> 00:03:34,835
+To understand why, we need to understand the forces at work inside the nucleus.
+
+42
+00:03:36,585 --> 00:03:38,688
+Here is the great puzzle of the nucleus.
+
+43
+00:03:39,138 --> 00:03:43,063
+Protons are all positively charged, and like charges repel.
+
+44
+00:03:43,513 --> 00:03:49,162
+Crammed together at these tiny distances, the electric push between two protons is enormous.
+
+45
+00:03:49,612 --> 00:03:54,635
+By all rights, every nucleus with more than one proton should instantly blow itself apart.
+
+46
+00:03:55,085 --> 00:03:58,162
+So something must be holding it together. Something stronger.
+
+47
+00:03:58,612 --> 00:04:00,518
+We call it the strong nuclear force.
+
+48
+00:04:00,968 --> 00:04:06,607
+At the distances inside a nucleus, it's around a hundred times stronger than the electric repulsion.
+
+49
+00:04:07,057 --> 00:04:13,274
+And it acts between all nucleons. Proton to proton, proton to neutron, neutron to neutron.
+
+50
+00:04:13,724 --> 00:04:16,780
+But it has a catch. Its range is incredibly short.
+
+51
+00:04:17,230 --> 00:04:23,501
+Once two nucleons are more than a few times their own width apart, the strong force drops away to almost nothing.
+
+52
+00:04:23,951 --> 00:04:27,124
+The electric force, on the other hand, reaches much further.
+
+53
+00:04:27,574 --> 00:04:39,048
+So every nucleus is a tug of war. The strong force grips each nucleon only to its closest neighbors, while every proton pushes on every other proton across the whole nucleus.
+
+54
+00:04:39,498 --> 00:04:46,375
+Neutrons act like the glue in this battle. They add strong force attraction without adding any electric repulsion.
+
+55
+00:04:46,825 --> 00:04:50,665
+That's why heavier nuclei need more and more neutrons to stay together.
+
+56
+00:04:52,415 --> 00:04:57,150
+And if we zoom in even further, protons and neutrons themselves aren't fundamental.
+
+57
+00:04:57,600 --> 00:05:00,761
+Each one is made of three smaller particles called quarks.
+
+58
+00:05:01,211 --> 00:05:03,932
+A proton is two up quarks and one down quark.
+
+59
+00:05:04,382 --> 00:05:07,149
+A neutron is one up quark and two down quarks.
+
+60
+00:05:07,599 --> 00:05:12,655
+The quarks are bound together by particles called gluons, the carriers of the strong force.
+
+61
+00:05:13,105 --> 00:05:21,242
+The force between nucleons is really a leftover of this deeper force, a bit like how neutral atoms can still stick together into molecules.
+
+62
+00:05:21,692 --> 00:05:29,161
+For the rest of this video though, we can think of protons and neutrons as tiny balls. That picture gets us remarkably far.
+
+63
+00:05:30,911 --> 00:05:33,962
+Now for one of the most surprising facts in all of physics.
+
+64
+00:05:34,412 --> 00:05:43,495
+If you weigh a helium nucleus, two protons and two neutrons bound together, and then weigh those four particles separately, you'll find the nucleus is lighter.
+
+65
+00:05:43,945 --> 00:05:45,965
+About zero point eight percent lighter.
+
+66
+00:05:46,415 --> 00:05:47,608
+Where did that mass go?
+
+67
+00:05:48,058 --> 00:05:55,187
+It was released as energy when the nucleus formed. This is Einstein's famous equation, E equals m c squared.
+
+68
+00:05:55,637 --> 00:06:05,150
+Mass and energy are two forms of the same thing, and the speed of light squared is such a huge number that a tiny bit of mass is worth a colossal amount of energy.
+
+69
+00:06:05,600 --> 00:06:11,397
+This missing mass is called the mass defect, and the energy it corresponds to is the binding energy.
+
+70
+00:06:11,847 --> 00:06:16,298
+It's the energy you would need to put back in to pull the nucleus completely apart.
+
+71
+00:06:16,748 --> 00:06:22,690
+The more binding energy each nucleon has, the more tightly it's held, and the more stable the nucleus.
+
+72
+00:06:24,440 --> 00:06:30,669
+If we plot the binding energy per nucleon for every element, we get one of the most important graphs in science.
+
+73
+00:06:31,119 --> 00:06:39,684
+It rises steeply through the light elements, peaks around iron and nickel, then slowly falls away toward the heaviest elements like uranium.
+
+74
+00:06:40,134 --> 00:06:44,861
+Iron sits at the top of the hill. Its nucleons are among the most tightly bound of all.
+
+75
+00:06:45,311 --> 00:06:47,277
+And this curve tells us something powerful.
+
+76
+00:06:47,727 --> 00:06:51,374
+Any nuclear reaction that moves toward iron releases energy.
+
+77
+00:06:51,824 --> 00:06:56,799
+Light nuclei, on the left, can release energy by joining together. That's fusion.
+
+78
+00:06:57,249 --> 00:07:01,999
+Heavy nuclei, on the right, can release energy by splitting apart. That's fission.
+
+79
+00:07:02,449 --> 00:07:08,912
+Keep this curve in mind. It explains the Sun, nuclear power, and even where the atoms in your body came from.
+
+80
+00:07:10,662 --> 00:07:13,705
+But first, why do some nuclei fall apart on their own?
+
+81
+00:07:14,155 --> 00:07:22,838
+If we map every known nucleus, with protons going up and neutrons going across, the stable ones form a narrow band called the valley of stability.
+
+82
+00:07:23,288 --> 00:07:28,465
+For light elements, stable nuclei have roughly equal numbers of protons and neutrons.
+
+83
+00:07:28,915 --> 00:07:36,234
+For heavier ones, the band curves toward more neutrons, needing that extra glue to hold back the growing electric repulsion.
+
+84
+00:07:36,684 --> 00:07:41,904
+Of the thousands of nuclei that have been studied, only about two hundred and fifty are stable.
+
+85
+00:07:42,354 --> 00:07:47,717
+Everything else is unstable. Too many neutrons, too many protons, or simply too big.
+
+86
+00:07:48,167 --> 00:07:56,650
+And unstable nuclei do something remarkable. They change themselves, by throwing off particles and energy. This is radioactivity.
+
+87
+00:07:58,400 --> 00:08:09,860
+Radioactivity was discovered by accident in 1896, when Henri Becquerel found that uranium salts could fog a photographic plate wrapped in black paper.
+
+88
+00:08:10,310 --> 00:08:13,529
+We now know there are three main types of radioactive decay.
+
+89
+00:08:13,979 --> 00:08:22,313
+The first is alpha decay. A heavy nucleus spits out a tight bundle of two protons and two neutrons. That's just a helium nucleus.
+
+90
+00:08:22,763 --> 00:08:30,907
+The parent nucleus loses two protons, so it becomes a different element. Uranium two thirty eight, for example, becomes thorium.
+
+91
+00:08:31,357 --> 00:08:38,646
+The second is beta decay. Here, inside a nucleus with too many neutrons, a neutron transforms into a proton.
+
+92
+00:08:39,096 --> 00:08:46,437
+As it does, it creates and fires out an electron, along with an almost massless, ghostly particle called an antineutrino.
+
+93
+00:08:46,887 --> 00:08:54,148
+The nucleus gains a proton, so again, it becomes a new element. Carbon fourteen becomes nitrogen fourteen.
+
+94
+00:08:54,598 --> 00:09:02,681
+There's also a mirror version, where a proton turns into a neutron and emits a positron, the antimatter twin of the electron.
+
+95
+00:09:03,131 --> 00:09:14,502
+The third is gamma decay. After a decay, a nucleus is often left with excess energy. It settles down by emitting a gamma ray, a photon of extremely high energy light.
+
+96
+00:09:14,952 --> 00:09:19,269
+Gamma decay doesn't change the element at all. It just releases energy.
+
+97
+00:09:19,719 --> 00:09:23,386
+These three kinds of radiation penetrate matter very differently.
+
+98
+00:09:23,836 --> 00:09:28,704
+Alpha particles are stopped by a sheet of paper, or even the outer layer of your skin.
+
+99
+00:09:29,154 --> 00:09:32,739
+Beta particles can be stopped by a few millimeters of aluminum.
+
+100
+00:09:33,189 --> 00:09:37,959
+Gamma rays are the most penetrating. It takes thick lead or concrete to block them.
+
+101
+00:09:39,709 --> 00:09:41,928
+So when does an unstable nucleus decay?
+
+102
+00:09:42,378 --> 00:09:52,084
+Here's the strange part. For any single nucleus, it's completely random. It might decay in the next second, or in a million years. There is no way to predict it.
+
+103
+00:09:52,534 --> 00:09:59,059
+But put together billions upon billions of them, and the randomness averages out into remarkable predictability.
+
+104
+00:09:59,509 --> 00:10:05,224
+Every radioactive isotope has a half-life: the time it takes for half of any sample to decay.
+
+105
+00:10:05,674 --> 00:10:10,986
+After one half-life, half remains. After two, a quarter. After three, an eighth. And so on.
+
+106
+00:10:11,436 --> 00:10:13,465
+Half-lives span an incredible range.
+
+107
+00:10:13,915 --> 00:10:24,489
+A free neutron, outside a nucleus, has a half-life of about ten minutes. Uranium two thirty eight has a half-life of four and a half billion years, about the age of the Earth.
+
+108
+00:10:24,939 --> 00:10:29,131
+Carbon fourteen has a half-life of about five thousand seven hundred years.
+
+109
+00:10:29,581 --> 00:10:37,317
+Living things constantly take in carbon fourteen while they're alive. When they die, the intake stops, and the clock starts ticking.
+
+110
+00:10:37,767 --> 00:10:49,711
+By measuring how much carbon fourteen is left in bone, wood or cloth, scientists can tell how long ago it died, going back around fifty thousand years. This is radiocarbon dating.
+
+111
+00:10:51,461 --> 00:10:54,597
+Now, back to our curve, and the heavy nuclei on the right.
+
+112
+00:10:55,047 --> 00:11:05,959
+In 1938, scientists discovered that when a uranium two thirty five nucleus absorbs a slow neutron, it can become so unstable that it splits in two.
+
+113
+00:11:06,409 --> 00:11:07,706
+This is nuclear fission.
+
+114
+00:11:08,156 --> 00:11:17,553
+The nucleus wobbles, stretches like a drop of water, and tears into two smaller nuclei, for example barium and krypton, releasing two or three new neutrons.
+
+115
+00:11:18,003 --> 00:11:26,678
+The fragments together weigh slightly less than the original. That missing mass becomes energy, about two hundred million electron volts per split.
+
+116
+00:11:27,128 --> 00:11:34,177
+That's tens of millions of times more energy than you get from a single chemical reaction, like burning a molecule of fuel.
+
+117
+00:11:34,627 --> 00:11:43,707
+And here's the key. Those new neutrons can hit other uranium nuclei, causing them to split too, releasing more neutrons, which split more nuclei.
+
+118
+00:11:44,157 --> 00:11:45,475
+This is a chain reaction.
+
+119
+00:11:45,925 --> 00:11:56,618
+In a nuclear power plant, the chain reaction is carefully controlled. Control rods absorb extra neutrons, so that on average, each fission triggers exactly one more.
+
+120
+00:11:57,068 --> 00:12:03,482
+The heat boils water into steam, which spins turbines and generates electricity, without burning anything.
+
+121
+00:12:03,932 --> 00:12:09,824
+A single fuel pellet, about the size of a fingertip, holds roughly as much energy as a tonne of coal.
+
+122
+00:12:10,274 --> 00:12:16,389
+In a nuclear weapon, the chain reaction is allowed to run away, multiplying in a fraction of a second.
+
+123
+00:12:16,839 --> 00:12:19,301
+The same physics. A very different purpose.
+
+124
+00:12:21,051 --> 00:12:26,338
+And on the left side of the curve, among the light nuclei, lies the opposite process. Fusion.
+
+125
+00:12:26,788 --> 00:12:31,312
+When two light nuclei collide hard enough, they can merge into one heavier nucleus.
+
+126
+00:12:31,762 --> 00:12:38,412
+For example, deuterium and tritium can fuse to make helium, plus a neutron and a large burst of energy.
+
+127
+00:12:38,862 --> 00:12:42,984
+Per kilogram of fuel, fusion releases even more energy than fission.
+
+128
+00:12:43,434 --> 00:12:48,316
+But there's a problem. Both nuclei are positively charged, so they repel each other.
+
+129
+00:12:48,766 --> 00:12:56,838
+To get close enough for the strong force to grab hold, they have to be moving incredibly fast. That means temperatures of millions of degrees.
+
+130
+00:12:57,288 --> 00:13:03,555
+At those temperatures, atoms are torn apart into a glowing soup of nuclei and electrons called plasma.
+
+131
+00:13:04,005 --> 00:13:08,787
+There is one place where this happens naturally, on a gigantic scale. The stars.
+
+132
+00:13:09,237 --> 00:13:17,973
+At the core of the Sun, at around fifteen million degrees, hydrogen nuclei fuse into helium, around six hundred million tonnes every second.
+
+133
+00:13:18,423 --> 00:13:26,096
+In the process, about four million tonnes of mass disappears every second, turned into the light and heat that reach us here on Earth.
+
+134
+00:13:26,546 --> 00:13:38,631
+Even then, the Sun's core isn't quite hot enough by classical physics. Fusion only happens because of a quantum effect called tunneling, which lets nuclei sometimes slip through the electric barrier between them.
+
+135
+00:13:39,081 --> 00:13:47,538
+Here on Earth, scientists are working to build fusion reactors, holding plasma hotter than the Sun's core in place with powerful magnetic fields.
+
+136
+00:13:47,988 --> 00:13:53,079
+If they succeed, it could provide abundant energy from fuel found in ordinary water.
+
+137
+00:13:54,829 --> 00:13:56,466
+Fusion doesn't stop at helium.
+
+138
+00:13:56,916 --> 00:14:05,171
+In massive stars, helium fuses into carbon, carbon into oxygen and neon, and onward, layer by layer, all the way up to iron.
+
+139
+00:14:05,621 --> 00:14:12,476
+And there it stops. Because iron sits at the peak of the curve, fusing it doesn't release energy. It costs energy.
+
+140
+00:14:12,926 --> 00:14:18,826
+When a massive star's core fills with iron, it collapses, and the star explodes as a supernova.
+
+141
+00:14:19,276 --> 00:14:29,160
+In these explosions, and in collisions between neutron stars, elements heavier than iron are forged, like gold, silver and uranium, and scattered across space.
+
+142
+00:14:29,610 --> 00:14:33,717
+Those scattered atoms became new stars, new planets, and eventually, us.
+
+143
+00:14:34,167 --> 00:14:42,559
+The carbon in your cells, the oxygen you breathe, the iron in your blood, were all made inside stars, by the nuclear physics we've just explored.
+
+144
+00:14:44,309 --> 00:14:45,283
+So let's recap.
+
+145
+00:14:45,733 --> 00:14:50,098
+Every atom has a tiny, dense nucleus, made of protons and neutrons.
+
+146
+00:14:50,548 --> 00:14:55,839
+The number of protons decides the element. The number of neutrons decides the isotope.
+
+147
+00:14:56,289 --> 00:15:01,674
+The strong force holds the nucleus together, fighting the electric repulsion between protons.
+
+148
+00:15:02,124 --> 00:15:07,633
+Binding energy makes nuclei tightly bound, with iron and nickel the most tightly bound of all.
+
+149
+00:15:08,083 --> 00:15:14,448
+Unstable nuclei decay by alpha, beta or gamma radiation, at rates set by their half-lives.
+
+150
+00:15:14,898 --> 00:15:20,149
+Heavy nuclei release energy by splitting. Light nuclei release energy by fusing.
+
+151
+00:15:20,599 --> 00:15:26,555
+And that one simple curve explains why the stars shine, how nuclear power works, and where you came from.
+
+152
+00:15:27,005 --> 00:15:32,906
+That's the very basics of nuclear physics. Thanks for watching, and if this helped, subscribe for more.
