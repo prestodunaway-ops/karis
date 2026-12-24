@@ -1,6 +1,6 @@
 # YouTube Short: "Uranus Rolls Around the Sun Sideways"
 
-`uranus-short.mp4` is **1440×2560 at 60 fps** and about 27 s long. It ends hard on "like a bowling ball", with no outro or question, so it loops straight back to the start.
+`uranus-short.mp4` is **4K (2160×3840) at 60 fps** and about 27 s long. It ends hard on "like a bowling ball", with no outro or question, so it loops straight back to the start.
 
 - **Voice-over:** AI voice (Kokoro `af_heart` at 1.04×) with burned-in captions.
 - **Rendering:** the same ray-cast planet engine as the other planet Shorts. Uranus is pale cyan with a polar hood and its narrow dark rings, and tips over to 98°.
@@ -33,5 +33,5 @@ python3 voice.py <kokoro_model_dir> $B af_heart 1.04
 python3 render.py $B --stills 2.6,12.5,20.6     # previews
 python3 music.py $B
 python3 render.py $B                            # resumable 60 fps segments -> video.mp4
-ffmpeg -i $B/video.mp4 -i $B/mix.wav -map 0:v -map 1:a -c:v libx264 -preset slow -crf 17 -maxrate 22M -bufsize 44M -pix_fmt yuv420p -t 26.95 -af afade=t=out:st=26.85:d=0.1 -c:a aac -b:a 192k -movflags +faststart uranus-short.mp4
+ffmpeg -i $B/video.mp4 -i $B/mix.wav -map 0:v -map 1:a -c:v libx264 -preset slow -crf 16 -maxrate 26M -bufsize 52M -pix_fmt yuv420p -t 26.95 -af afade=t=out:st=26.85:d=0.1 -c:a aac -b:a 192k -movflags +faststart uranus-short.mp4
 ```

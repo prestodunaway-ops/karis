@@ -1,4 +1,4 @@
-"""'Uranus' Short: 1440x2560 at 60 fps, rendered in resumable segments.
+"""'Uranus' Short: 4K 2160x3840 at 60 fps, rendered in resumable segments.
 Shares the ray-cast planet engine with the Saturn/Mars/Moon/Neptune Shorts: sideways Uranus with its narrow rings,
 42-year seasons, a frost overlay, hydrogen-sulfide clouds, the giant impact and the sideways roll around the Sun.
 usage: python3 render.py BUILD [--stills t1,t2] [--workers N] [--one]"""
@@ -9,7 +9,7 @@ from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "black-hole-fall"))
 import assets  # procedural noise + starfield from the black-hole Short
 
-W, H, FPS = 1440, 2560, 60
+W, H, FPS = 2160, 3840, 60
 S = W / 1080  # layout is written in 1080-wide units and scaled
 f32 = np.float32
 TAU = 2 * math.pi
@@ -499,7 +499,7 @@ if __name__ == "__main__":
             print(f"{tg}: {time.time() - t0:.2f}s", flush=True)
         sys.exit()
     import multiprocessing as mp
-    n = int(DUR * FPS); SEG = 600
+    n = int(DUR * FPS); SEG = 240
     sd = f"{B}/segs"; os.makedirs(sd, exist_ok=True)
     t0 = time.time()
     with mp.get_context("fork").Pool(args.workers) as pool:
